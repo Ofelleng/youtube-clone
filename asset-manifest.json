@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/youtube-clone/static/css/main.41dc298f.css",
+    "main.js": "/youtube-clone/static/js/main.985514db.js",
+    "index.html": "/youtube-clone/index.html",
+    "main.41dc298f.css.map": "/youtube-clone/static/css/main.41dc298f.css.map",
+    "main.985514db.js.map": "/youtube-clone/static/js/main.985514db.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.41dc298f.css",
+    "static/js/main.985514db.js"
+  ]
+}
