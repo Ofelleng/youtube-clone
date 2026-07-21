@@ -1,0 +1,27 @@
+.chip-bar {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.chip {
+  background: #f2f2f2;
+  padding: 6px 14px;
+  border-radius: 16px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.1s;
+  white-space: nowrap;
+  color: #0f0f0f;
+}
+
+.chip:hover {
+  background: #e5e5e5;
+}
+
+.chip.active {
+  background: #0f0f0f;
+  color: white;
+}
